@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I'm Sri Nithya 👋
+🎓 ECE 2026 Graduate
+About Me
+- Passionate about Hardware and Software Engineering
+- Interested in Embedded Systems, VLSI, and Software Development
+- Learning Java, Data Structures, and Problem Solving
+- Open to Internship and Full-Time Opportunities
 
-<!--
-**srinithya5005-droid/srinithya5005-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical Skills
 
-Here are some ideas to get you started:
+- C Programming
+- Java
+- Data Structures
+- Embedded C
+- Linux
+- Java
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+
+- Linked List Operations
+- File Handling Applications
+- Recursive Programming Problems
+- Mini Preprocessor in C
+
+Interests
+
+- Software Development
+- Embedded Systems
+- Problem Solving
+
+Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/sri-nithya-901821325
+- GitHub: https://github.com/srinithya5005-droid
